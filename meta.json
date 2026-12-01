@@ -1,0 +1,18 @@
+{
+  "description": "Spec Kit guide: spec-driven development with AI coding agents. Tool-agnostic workflow, templates (constitution, spec, plan, tasks), agent prompts, Claude Code commands and a Python checker that traces requirements to tasks and tests.",
+  "topics": [
+    "spec-kit",
+    "spec-driven-development",
+    "ai-coding-agents",
+    "claude-code",
+    "requirements-engineering",
+    "software-specification",
+    "prompt-engineering",
+    "ai-assisted-development",
+    "templates",
+    "agentic-coding",
+    "copilot",
+    "cursor"
+  ],
+  "pages": true
+}
